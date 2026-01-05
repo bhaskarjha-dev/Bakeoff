@@ -1,0 +1,88 @@
+[project]
+name = "bakeoff"
+version = "0.1.0"
+description = "Empirical comparison of classical ML, prompting, long context, retrieval, LoRA/QLoRA fine-tuning, and distillation for regulatory circular extraction"
+readme = "README.md"
+requires-python = ">=3.14,<3.15"
+dependencies = [
+    "accelerate>=1.12.0",
+    "anthropic>=0.75.0",
+    "beautifulsoup4>=4.14.0",
+    "bitsandbytes>=0.50.2",
+    "google-genai>=1.60.0",
+    "httpx>=0.28.1",
+    "inspect-ai>=0.3.280",
+    "jsonschema>=4.25.0",
+    "lxml>=6.0.0",
+    "matplotlib>=3.10.0",
+    "mlflow>=3.18.0",
+    "numpy>=2.2.0",
+    "openai>=2.20.0",
+    "opentelemetry-api>=1.38.0",
+    "opentelemetry-sdk>=1.38.0",
+    "peft>=0.20.0",
+    "pydantic>=2.14.0",
+    "pyyaml>=6.0.3",
+    "rank-bm25>=0.2.2",
+    "safetensors>=0.7.0",
+    "scikit-learn>=1.7.0",
+    "scipy>=1.18.0",
+    "shap>=0.54.0",
+    "statsmodels>=0.15.0",
+    "torch>=2.15.0",
+    "transformers>=5.24.0",
+    "trl>=1.18.0",
+    "xgboost>=3.4.0",
+]
+
+[project.scripts]
+bakeoff = "bakeoff.cli:main"
+
+[dependency-groups]
+dev = [
+    "hypothesis>=6.150.0",
+    "pyrefly>=1.5.0",
+    "pytest>=9.2.0",
+    "ruff>=0.17.0",
+]
+
+[build-system]
+requires = ["hatchling>=1.27.0"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/bakeoff"]
+
+[[tool.uv.index]]
+name = "pytorch-cu132"
+url = "https://download.pytorch.org/whl/cu132"
+explicit = true
+
+[tool.uv.sources]
+torch = [
+    { index = "pytorch-cu132", marker = "sys_platform == 'win32'" },
+]
+
+[tool.ruff]
+target-version = "py314"
+line-length = 100
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM", "RUF"]
+ignore = ["E501"]
+
+[tool.pyrefly]
+project-includes = ["src", "tests"]
+python-version = "3.14"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "unit: fast offline unit tests",
+    "property: Hypothesis property-based tests",
+    "contract: JSON Schema and OpenAPI contract validation tests",
+    "integration: offline end-to-end pipeline integration tests",
+    "gpu: tests requiring a local CUDA GPU",
+    "trl_parity: step-loss parity check between custom train.py loop and TRL SFTTrainer",
+]
