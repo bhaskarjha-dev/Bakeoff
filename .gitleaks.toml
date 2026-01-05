@@ -1,0 +1,16 @@
+title = "Bakeoff secret scan configuration"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Exclude local virtualenvs, caches, and untracked spec directory"
+paths = [
+  '''^\.venv/''',
+  '''^\.spec/''',
+  '''^cache/''',
+  '''^checkpoints/''',
+  '''^adapters/''',
+  '''^data/raw/''',
+  '''^data/processed/''',
+]

@@ -1,0 +1,39 @@
+# Private planning & credentials
+.spec/
+CONTRACT.md
+.env
+.env.*
+!.env.example
+
+# Environments & build caches
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.pyrefly/
+*.egg-info/
+dist/
+build/
+
+# Large data, caches, DBs, model weights & binary eval logs
+cache/
+data/raw/
+data/processed/
+checkpoints/
+adapters/
+results/predictions/
+mlflow.db*
+mlruns/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.gguf
+*.onnx
+*.eval
+*.sqlite
+*.sqlite3
+*.db
+*.pdf
