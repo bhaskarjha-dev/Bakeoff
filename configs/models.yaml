@@ -1,0 +1,93 @@
+schema_version: "1.0.0"
+updated_on: "2026-11-28"
+
+aliases:
+  chat-default:
+    provider: google
+    model_id: gemini-3.5-flash-lite
+    env_key: GEMINI_API_KEY
+    fallbacks:
+      - provider: groq
+        model_id: llama-3.3-70b-versatile
+        env_key: GROQ_API_KEY
+      - provider: mistral
+        model_id: mistral-small-latest
+        env_key: MISTRAL_API_KEY
+      - provider: openai
+        model_id: gpt-4o-mini
+        env_key: OPENAI_API_KEY
+
+  chat-cheap:
+    provider: google
+    model_id: gemini-3.5-flash-lite
+    env_key: GEMINI_API_KEY
+    fallbacks:
+      - provider: groq
+        model_id: llama-3.1-8b-instant
+        env_key: GROQ_API_KEY
+
+  exp-distill-teacher:
+    provider: google
+    model_id: gemini-4-hydrogen
+    env_key: GEMINI_API_KEY
+    fallbacks:
+      - provider: anthropic
+        model_id: claude-sonnet-4-20250514
+        env_key: ANTHROPIC_API_KEY
+      - provider: openai
+        model_id: gpt-4o
+        env_key: OPENAI_API_KEY
+
+  exp-long-context:
+    provider: google
+    model_id: gemini-3.5-flash-lite
+    env_key: GEMINI_API_KEY
+    supports_prefix_cache: true
+
+  exp-open-prompt:
+    provider: transformers_local
+    model_id: Qwen/Qwen3-0.6B
+    revision: main
+
+  embed-open:
+    provider: transformers_local
+    model_id: Qwen/Qwen3-Embedding-0.6B
+    dimensions: 768
+
+  encoder-baseline:
+    provider: transformers_local
+    model_id: answerdotai/ModernBERT-base
+    fallback_model_id: microsoft/deberta-v3-small
+
+pilot_candidates_12gb:
+  - alias: qwen3-0.6b
+    model_id: Qwen/Qwen3-0.6B
+    params_b: 0.6
+    recommended_precision: bf16_lora
+    gated: false
+  - alias: granite-4.2-3b
+    model_id: ibm-granite/granite-4.2-3b
+    params_b: 3.0
+    recommended_precision: bf16_lora
+    gated: false
+  - alias: qwen3-4b
+    model_id: Qwen/Qwen3-4B
+    params_b: 4.0
+    recommended_precision: bf16_lora
+    fallback_precision: nf4_qlora
+    gated: false
+  - alias: gemma-4-e4b
+    model_id: google/gemma-4-E4B-it
+    params_b: 4.5
+    recommended_precision: nf4_qlora
+    gated: false
+  - alias: granite-4.2-8b
+    model_id: ibm-granite/granite-4.2-8b
+    params_b: 8.0
+    recommended_precision: nf4_qlora
+    gated: false
+  - alias: gemma-3-1b
+    model_id: google/gemma-3-1b-it
+    params_b: 1.0
+    recommended_precision: bf16_lora
+    gated: true

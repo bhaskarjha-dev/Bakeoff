@@ -1,0 +1,86 @@
+schema_version: "1.0.0"
+effective_date: "2026-11-28"
+exchange_rate:
+  usd_to_inr: 84.50
+  source: "RBI reference rate benchmark (2026-11)"
+
+study_defaults:
+  monthly_circular_volume: 10000
+  volume_sensitivity_grid: [1000, 5000, 10000, 50000, 100000]
+  amortisation_months: 6
+  avg_clauses_per_circular: 4.0
+
+labelling_costs:
+  inr_per_circular: 45.0
+  inr_per_clause: 12.0
+  notes: "Single-pass domain analyst verification rate (INR)"
+  source: "Internal benchmark study estimate (2026-11)"
+
+gpu_hourly_rates:
+  rtx_3500_ada_12gb:
+    usd_per_hour: 0.45
+    inr_per_hour: 38.03
+    vram_gb: 12
+    source: "Workstation amortised power + comparable cloud 12GB Ada rate"
+  t4_16gb:
+    usd_per_hour: 0.35
+    inr_per_hour: 29.58
+    vram_gb: 16
+    source: "Public cloud on-demand T4 list rate"
+  l4_24gb:
+    usd_per_hour: 0.70
+    inr_per_hour: 59.15
+    vram_gb: 24
+    source: "Public cloud on-demand L4 list rate"
+
+token_rates_usd_per_1m:
+  gemini-3.5-flash-lite:
+    input: 0.30
+    cached_input: 0.03
+    output: 2.50
+    source: "Google Gemini Developer API pricing (2026-11)"
+  gemini-4-hydrogen:
+    input: 0.50
+    cached_input: 0.05
+    output: 3.00
+    source: "Google Gemini Developer API pricing estimate (2026-11)"
+  gemini-4-carbon:
+    input: 2.00
+    cached_input: 0.10
+    output: 10.00
+    source: "Google Gemini Developer API pricing (2026-11)"
+  gpt-4o-mini:
+    input: 0.15
+    cached_input: 0.075
+    output: 0.60
+    source: "OpenAI API pricing (2026-11)"
+  gpt-4o:
+    input: 2.50
+    cached_input: 1.25
+    output: 10.00
+    source: "OpenAI API pricing (2026-11)"
+  claude-sonnet-4-20250514:
+    input: 3.00
+    cached_input: 0.30
+    output: 15.00
+    source: "Anthropic API pricing (2026-11)"
+  llama-3.3-70b-versatile:
+    input: 0.59
+    cached_input: 0.59
+    output: 0.79
+    source: "Groq API pricing (2026-11)"
+  mistral-small-latest:
+    input: 0.10
+    cached_input: 0.10
+    output: 0.30
+    source: "Mistral API pricing (2026-11)"
+  self_hosted_12gb_ada:
+    input: 0.04
+    cached_input: 0.01
+    output: 0.16
+    source: "Derived from gpu_hourly_rates.rtx_3500_ada_12gb (1:4 prefill/decode split)"
+  classical_cpu:
+    input: 0.002
+    cached_input: 0.002
+    output: 0.002
+    source: "Standard 4-vCPU container amortised list rate"
