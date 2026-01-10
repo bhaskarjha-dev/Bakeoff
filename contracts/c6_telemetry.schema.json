@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://bakeoff.local/contracts/c6_telemetry.schema.json",
+  "title": "C6 GenAI Telemetry Span Attributes",
+  "type": "object",
+  "required": [
+    "trace_id",
+    "span_id",
+    "gen_ai.provider.name",
+    "gen_ai.operation.name",
+    "gen_ai.request.model",
+    "gen_ai.response.model",
+    "gen_ai.usage.input_tokens",
+    "gen_ai.usage.output_tokens",
+    "app.cost_usd",
+    "app.cost_inr",
+    "app.eval.case_id"
+  ],
+  "properties": {
+    "trace_id": { "type": "string", "pattern": "^[a-f0-9]{32}$" },
+    "span_id": { "type": "string", "pattern": "^[a-f0-9]{16}$" },
+    "gen_ai.provider.name": { "type": "string" },
+    "gen_ai.operation.name": { "type": "string" },
+    "gen_ai.request.model": { "type": "string" },
+    "gen_ai.response.model": { "type": "string" },
+    "gen_ai.usage.input_tokens": { "type": "integer", "minimum": 0 },
+    "gen_ai.usage.cached_input_tokens": { "type": "integer", "minimum": 0 },
+    "gen_ai.usage.output_tokens": { "type": "integer", "minimum": 0 },
+    "app.cost_usd": { "type": "number", "minimum": 0 },
+    "app.cost_inr": { "type": "number", "minimum": 0 },
+    "app.tenant": { "type": "string" },
+    "app.run_id": { "type": "string" },
+    "app.eval.case_id": { "type": "string" }
+  }
+}

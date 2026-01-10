@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://bakeoff.local/contracts/rl_env.schema.json",
+  "title": "Bakeoff Extraction RL Environment Contract",
+  "type": "object",
+  "required": ["schema_version", "methods", "reward_components", "splits"],
+  "properties": {
+    "schema_version": { "type": "string", "const": "1.0.0" },
+    "methods": {
+      "type": "array",
+      "const": ["reset", "step", "score"]
+    },
+    "reward_components": {
+      "type": "array",
+      "items": { "type": "string" },
+      "minItems": 3
+    },
+    "splits": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  }
+}

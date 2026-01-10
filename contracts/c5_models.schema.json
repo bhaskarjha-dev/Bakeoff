@@ -1,0 +1,37 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://bakeoff.local/contracts/c5_models.schema.json",
+  "title": "C5 Model Alias & Pricing Contract",
+  "type": "object",
+  "required": ["schema_version", "updated_on", "aliases", "pilot_candidates_12gb"],
+  "properties": {
+    "schema_version": { "type": "string", "const": "1.0.0" },
+    "updated_on": { "type": "string", "format": "date" },
+    "aliases": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["provider", "model_id"],
+        "properties": {
+          "provider": { "type": "string", "enum": ["google", "openai", "anthropic", "groq", "mistral", "vllm", "transformers_local"] },
+          "model_id": { "type": "string", "minLength": 1 },
+          "env_key": { "type": "string" },
+          "supports_prefix_cache": { "type": "boolean" }
+        }
+      }
+    },
+    "pilot_candidates_12gb": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["alias", "model_id", "params_b", "recommended_precision"],
+        "properties": {
+          "alias": { "type": "string" },
+          "model_id": { "type": "string" },
+          "params_b": { "type": "number", "minimum": 0.1 },
+          "recommended_precision": { "type": "string", "enum": ["bf16_lora", "fp16_lora", "nf4_qlora"] }
+        }
+      }
+    }
+  }
+}
