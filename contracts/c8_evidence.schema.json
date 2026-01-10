@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://bakeoff.local/contracts/c8_evidence.schema.json",
+  "title": "C8 Evidence Block",
+  "type": "object",
+  "required": ["schema_version", "project", "repository", "generated_at", "commit_sha", "rows"],
+  "properties": {
+    "schema_version": { "type": "string", "const": "1.0.0" },
+    "project": { "type": "string" },
+    "repository": { "type": "string", "format": "uri" },
+    "generated_at": { "type": "string", "format": "date-time" },
+    "commit_sha": { "type": "string", "minLength": 7 },
+    "ci_run_url": { "type": ["string", "null"] },
+    "rows": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "claim",
+          "kind",
+          "metric",
+          "value",
+          "n",
+          "method",
+          "verifiability",
+          "command",
+          "date",
+          "commit",
+          "model_or_hardware",
+          "results_path"
+        ],
+        "properties": {
+          "id": { "type": "string", "minLength": 1 },
+          "claim": { "type": "string", "minLength": 1 },
+          "kind": { "type": "string", "enum": ["comparison", "count", "cost", "latency", "other"] },
+          "metric": { "type": "string", "minLength": 1 },
+          "value": { "type": ["string", "number", "null"] },
+          "ci_low": { "type": ["number", "null"] },
+          "ci_high": { "type": ["number", "null"] },
+          "n": { "type": ["integer", "null"] },
+          "method": { "type": "string" },
+          "verifiability": { "type": "string", "enum": ["V1", "V2", "V3", "PENDING"] },
+          "command": { "type": "string" },
+          "repro_minutes": { "type": ["number", "null"] },
+          "repro_cost_inr": { "type": ["number", "null"] },
+          "date": { "type": ["string", "null"] },
+          "commit": { "type": ["string", "null"] },
+          "model_or_hardware": { "type": ["string", "null"] },
+          "results_path": { "type": ["string", "null"] }
+        }
+      }
+    }
+  }
+}

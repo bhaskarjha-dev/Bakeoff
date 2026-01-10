@@ -1,0 +1,101 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://bakeoff.local/contracts/c2_results.schema.json",
+  "title": "C2 Evaluation Results",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "suite",
+    "split",
+    "dataset_version",
+    "dataset_sha256",
+    "n",
+    "seeds",
+    "arm",
+    "commit_sha",
+    "hardware",
+    "timestamp",
+    "metrics"
+  ],
+  "properties": {
+    "schema_version": { "type": "string", "const": "1.0.0" },
+    "suite": { "type": "string", "minLength": 1 },
+    "split": { "type": "string", "enum": ["smoke", "dev", "test", "time_split", "cross_regulator_split", "agreement"] },
+    "dataset_version": { "type": "string", "minLength": 1 },
+    "dataset_sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "n": { "type": "integer", "minimum": 1 },
+    "seeds": { "type": "array", "items": { "type": "integer" }, "minItems": 1 },
+    "arm": { "type": "string", "minLength": 1 },
+    "model_aliases": { "type": "array", "items": { "type": "string" } },
+    "resolved_model_ids": { "type": "array", "items": { "type": "string" } },
+    "price_table_date": { "type": ["string", "null"] },
+    "commit_sha": { "type": "string", "minLength": 7 },
+    "hardware": { "type": "string", "minLength": 1 },
+    "timestamp": { "type": "string", "format": "date-time" },
+    "metrics": {
+      "type": "object",
+      "required": ["circular_field_f1", "obligation_record_f1", "schema_validity", "span_faithfulness"],
+      "properties": {
+        "circular_field_f1": { "$ref": "#/$defs/metricValue" },
+        "circular_exact_accuracy": { "$ref": "#/$defs/metricValue" },
+        "obligation_record_f1": { "$ref": "#/$defs/metricValue" },
+        "detection_f1": { "$ref": "#/$defs/metricValue" },
+        "cross_refs_f1": { "$ref": "#/$defs/metricValue" },
+        "span_faithfulness": { "$ref": "#/$defs/metricValue" },
+        "schema_validity": { "$ref": "#/$defs/metricValue" },
+        "cost_per_correct_inr": { "$ref": "#/$defs/metricValue" },
+        "p50_latency_ms": { "$ref": "#/$defs/metricValue" },
+        "p95_latency_ms": { "$ref": "#/$defs/metricValue" }
+      }
+    },
+    "comparison": {
+      "type": "object",
+      "properties": {
+        "baseline_arm": { "type": "string" },
+        "delta": { "type": "number" },
+        "ci_low": { "type": "number" },
+        "ci_high": { "type": "number" },
+        "mde_points": { "type": "number", "maximum": 3.0 },
+        "observed_mde_points": { "type": "number", "minimum": 0 },
+        "power_target": { "type": "number" },
+        "holm_p_value": { "type": "number" },
+        "mcnemar_p_value": { "type": ["number", "null"] },
+        "gate_passed": { "type": "boolean" }
+      }
+    },
+    "compute": {
+      "type": "object",
+      "properties": {
+        "gpu_model": { "type": "string" },
+        "gpu_hours": { "type": "number", "minimum": 0 },
+        "rate_inr_per_hour": { "type": "number", "minimum": 0 },
+        "rate_table_date": { "type": "string" },
+        "training_cost_inr": { "type": "number", "minimum": 0 }
+      }
+    },
+    "derived_from": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["path", "sha256"],
+        "properties": {
+          "path": { "type": "string" },
+          "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "metricValue": {
+      "type": "object",
+      "required": ["value"],
+      "properties": {
+        "value": { "type": "number" },
+        "ci_low": { "type": ["number", "null"] },
+        "ci_high": { "type": ["number", "null"] },
+        "ci_method": { "type": ["string", "null"] },
+        "resamples": { "type": ["integer", "null"] }
+      }
+    }
+  }
+}
