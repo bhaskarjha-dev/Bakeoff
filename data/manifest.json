@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_version": "bakeoff-2026-11-28",
+  "created_at": "2026-11-28T11:43:00.114810+00:00",
+  "seed": 20261116,
+  "time_cutoff": "2025-10-01",
+  "jaccard_threshold": 0.8,
+  "family_overlap_count": 0,
+  "family_overlaps": [],
+  "counts": {
+    "smoke": 30,
+    "dev": 152,
+    "test": 523,
+    "time_split": 176,
+    "cross_regulator_split": 272,
+    "train_all": 1088,
+    "train_50": 50,
+    "train_200": 200,
+    "train_1000": 1000
+  },
+  "sha256": {
+    "smoke": "ff9972e8157cc9352749b18b728f7f782533d35ffb8df983a43723da937917a6",
+    "c1_clauses_40": "26b7db306baebcb9e99744af592cf8f84b86f742b06eb519406ee6db2ea00436",
+    "dev": "8f0a933eb7f5c05f2c899815b24e7154414d927a25b7efe350f3e715803ccfd0",
+    "test": "ad9319dbee5da46400fa5377545f7c19aa2dc3451bda8d675007dd62676a0596",
+    "time_split": "f9ba9beab02dc64640729ef766ddeee8e2668bbacf9390cd842b29d669f149c0",
+    "cross_regulator_split": "9e8f23762dba24aa5d650bc156ccefb80f22245f7d1fbed905e8921767f114fe",
+    "train_all": "08c2de36838a05ec9370471f4deddcd30dcccddb3fe5a4fe307d197ff8bd5a2b",
+    "train_50": "a05a2a9b4666ea8725137dc2c67cac291646451b3e9388a2561743b3c37537d7",
+    "train_200": "3ef3a2cff1fddeafd7033dd0725ecc654f425cc570027eb123437c1fcd1d6a0f",
+    "train_1000": "7b09e7b0190692c8049788a9653ffc90bce30b2b3af8325c96cd6c127d30cb97"
+  },
+  "decontamination_dropped": {
+    "test": [],
+    "time_split": [],
+    "cross_regulator_split": []
+  },
+  "live_source_count": 3,
+  "inter_rater_provenance": null
+}
