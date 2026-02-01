@@ -1,0 +1,118 @@
+openapi: 3.1.0
+info:
+  title: Bakeoff C3 Local Retrieval Contract
+  version: 1.0.0
+paths:
+  /v1/search:
+    post:
+      summary: Hybrid BM25 + dense retrieval with RRF fusion and split leakage exclusion
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/SearchRequest"
+      responses:
+        "200":
+          description: Ranked regulatory passages
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SearchResponse"
+  /v1/changes:
+    get:
+      summary: Manifest and supersession diff list
+      parameters:
+        - name: since
+          in: query
+          required: false
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Supersession and amendment events
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/ChangeRecord"
+components:
+  schemas:
+    SearchRequest:
+      type: object
+      required: [query]
+      properties:
+        query:
+          type: string
+        top_k:
+          type: integer
+          default: 5
+        as_of:
+          type: ["string", "null"]
+        snapshot_tag:
+          type: ["string", "null"]
+        applies_to:
+          type: ["string", "null"]
+        exclude_doc_ids:
+          type: array
+          items:
+            type: string
+        exclude_clause_ids:
+          type: array
+          items:
+            type: string
+    PassageResult:
+      type: object
+      required: [doc_id, clause_id, span, score, snippet, snapshot_tag]
+      properties:
+        doc_id:
+          type: string
+        clause_id:
+          type: string
+        span:
+          type: array
+          items:
+            type: integer
+          minItems: 2
+          maxItems: 2
+        score:
+          type: number
+        snippet:
+          type: string
+        snapshot_tag:
+          type: string
+    SearchResponse:
+      type: object
+      required: [index_name, snapshot_tag, results]
+      properties:
+        index_name:
+          type: string
+        snapshot_tag:
+          type: string
+        results:
+          type: array
+          items:
+            $ref: "#/components/schemas/PassageResult"
+    ChangeRecord:
+      type: object
+      required: [doc_id, version, supersedes, amends, repeals]
+      properties:
+        doc_id:
+          type: string
+        version:
+          type: string
+        supersedes:
+          type: array
+          items:
+            type: string
+        amends:
+          type: array
+          items:
+            type: string
+        repeals:
+          type: array
+          items:
+            type: string
+        effective_from:
+          type: ["string", "null"]
