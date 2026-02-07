@@ -1,0 +1,170 @@
+{
+  "regulator": [
+    {
+      "feature": "tfidf:by rbi",
+      "mean_abs_shap": 1.35721
+    },
+    {
+      "feature": "tfidf:by sebi",
+      "mean_abs_shap": 0.322987
+    },
+    {
+      "feature": "tfidf:2022",
+      "mean_abs_shap": 0.06013
+    },
+    {
+      "feature": "tfidf:portal",
+      "mean_abs_shap": 0.056721
+    },
+    {
+      "feature": "tfidf:batch",
+      "mean_abs_shap": 0.026592
+    },
+    {
+      "feature": "tfidf:above",
+      "mean_abs_shap": 0.0025
+    },
+    {
+      "feature": "feat_has_periodic",
+      "mean_abs_shap": 0.0
+    },
+    {
+      "feature": "feat_has_on_or_before",
+      "mean_abs_shap": 0.0
+    },
+    {
+      "feature": "feat_has_within",
+      "mean_abs_shap": 0.0
+    },
+    {
+      "feature": "feat_has_shall_not",
+      "mean_abs_shap": 0.0
+    }
+  ],
+  "obligation_type": [
+    {
+      "feature": "feat_clause_len",
+      "mean_abs_shap": 0.0
+    },
+    {
+      "feature": "feat_has_condition",
+      "mean_abs_shap": 0.0
+    },
+    {
+      "feature": "feat_has_anaphora",
+      "mean_abs_shap": 0.0
+    },
+    {
+      "feature": "feat_has_ref_dl",
+      "mean_abs_shap": 0.0
+    },
+    {
+      "feature": "feat_has_periodic",
+      "mean_abs_shap": 0.0
+    },
+    {
+      "feature": "feat_has_on_or_before",
+      "mean_abs_shap": 0.0
+    },
+    {
+      "feature": "feat_has_within",
+      "mean_abs_shap": 0.0
+    },
+    {
+      "feature": "feat_has_shall_not",
+      "mean_abs_shap": 0.0
+    },
+    {
+      "feature": "feat_has_sebi",
+      "mean_abs_shap": 0.0
+    },
+    {
+      "feature": "feat_has_rbi",
+      "mean_abs_shap": 0.0
+    }
+  ],
+  "actor_class": [
+    {
+      "feature": "tfidf:and credit",
+      "mean_abs_shap": 0.357714
+    },
+    {
+      "feature": "tfidf:0039",
+      "mean_abs_shap": 0.269959
+    },
+    {
+      "feature": "tfidf:0434",
+      "mean_abs_shap": 0.263759
+    },
+    {
+      "feature": "tfidf:borrower",
+      "mean_abs_shap": 0.069832
+    },
+    {
+      "feature": "tfidf:inr",
+      "mean_abs_shap": 0.060944
+    },
+    {
+      "feature": "tfidf:14",
+      "mean_abs_shap": 0.026526
+    },
+    {
+      "feature": "tfidf:july",
+      "mean_abs_shap": 0.026199
+    },
+    {
+      "feature": "tfidf:portal",
+      "mean_abs_shap": 0.02206
+    },
+    {
+      "feature": "tfidf:the",
+      "mean_abs_shap": 0.020806
+    },
+    {
+      "feature": "tfidf:0434 tranche",
+      "mean_abs_shap": 0.019987
+    }
+  ],
+  "deadline_kind": [
+    {
+      "feature": "tfidf:on",
+      "mean_abs_shap": 0.343495
+    },
+    {
+      "feature": "tfidf:days",
+      "mean_abs_shap": 0.246015
+    },
+    {
+      "feature": "tfidf:the",
+      "mean_abs_shap": 0.112112
+    },
+    {
+      "feature": "tfidf:0039",
+      "mean_abs_shap": 0.103307
+    },
+    {
+      "feature": "tfidf:days of",
+      "mean_abs_shap": 0.053858
+    },
+    {
+      "feature": "tfidf:before",
+      "mean_abs_shap": 0.050119
+    },
+    {
+      "feature": "tfidf:on or",
+      "mean_abs_shap": 0.043809
+    },
+    {
+      "feature": "tfidf:july",
+      "mean_abs_shap": 0.042596
+    },
+    {
+      "feature": "tfidf:inr",
+      "mean_abs_shap": 0.042121
+    },
+    {
+      "feature": "tfidf:2023 24",
+      "mean_abs_shap": 0.041994
+    }
+  ]
+}

@@ -1,0 +1,360 @@
+{
+  "schema_version": "1.0.0",
+  "audit_type": "single_pass_sample_verification",
+  "external_second_rater_completed": false,
+  "sample_size": 50,
+  "verified_count": 50,
+  "sample_accuracy": 1.0,
+  "records": [
+    {
+      "case_id": "sebi-2025-02-18-0403#1.1",
+      "regulator": "SEBI",
+      "circular_number": "SEBI/HO/CFD/CMD/CIR/2025/503",
+      "span_faithful": true,
+      "obligation_count": 1
+    },
+    {
+      "case_id": "sebi-2025-02-18-0403#2.1",
+      "regulator": "SEBI",
+      "circular_number": "SEBI/HO/CFD/CMD/CIR/2025/503",
+      "span_faithful": true,
+      "obligation_count": 1
+    },
+    {
+      "case_id": "sebi-2025-02-18-0403#3.1",
+      "regulator": "SEBI",
+      "circular_number": "SEBI/HO/CFD/CMD/CIR/2025/503",
+      "span_faithful": true,
+      "obligation_count": 1
+    },
+    {
+      "case_id": "sebi-2025-02-18-0403#4.1",
+      "regulator": "SEBI",
+      "circular_number": "SEBI/HO/CFD/CMD/CIR/2025/503",
+      "span_faithful": true,
+      "obligation_count": 1
+    },
+    {
+      "case_id": "rbi-2024-03-04-0166#1.1",
+      "regulator": "RBI",
+      "circular_number": "RBI/2023-24/266/DoR.FIN.CIC.166",
+      "span_faithful": true,
+      "obligation_count": 1
+    },
+    {
+      "case_id": "rbi-2024-03-04-0166#2.1",
+      "regulator": "RBI",
+      "circular_number": "RBI/2023-24/266/DoR.FIN.CIC.166",
+      "span_faithful": true,
+      "obligation_count": 1
+    },
+    {
+      "case_id": "rbi-2024-03-04-0166#3.1",
+      "regulator": "RBI",
+      "circular_number": "RBI/2023-24/266/DoR.FIN.CIC.166",
+      "span_faithful": true,
+      "obligation_count": 1
+    },
+    {
+      "case_id": "rbi-2024-03-04-0166#4.1",
+      "regulator": "RBI",
+      "circular_number": "RBI/2023-24/266/DoR.FIN.CIC.166",
+      "span_faithful": true,
+      "obligation_count": 1
+    },
+    {
+      "case_id": "rbi-2022-02-18-0132#1.1",
+      "regulator": "RBI",
+      "circular_number": "RBI/2021-22/232/DOR.CRE.REC.132",
+      "span_faithful": true,
+      "obligation_count": 1
+    },
+    {
+      "case_id": "rbi-2022-02-18-0132#2.1",
+      "regulator": "RBI",
+      "circular_number": "RBI/2021-22/232/DOR.CRE.REC.132",
+      "span_faithful": true,
+      "obligation_count": 1
+    },
+    {
+      "case_id": "rbi-2022-02-18-0132#3.1",
+      "regulator": "RBI",
+      "circular_number": "RBI/2021-22/232/DOR.CRE.REC.132",
+      "span_faithful": true,
+      "obligation_count": 1
+    },
+    {
+      "case_id": "rbi-2022-02-18-0132#4.1",
+      "regulator": "RBI",
+      "circular_number": "RBI/2021-22/232/DOR.CRE.REC.132",
+      "span_faithful": true,
+      "obligation_count": 1
+    },
+    {
+      "case_id": "sebi-2022-09-09-0169#1.1",
+      "regulator": "SEBI",
+      "circular_number": "SEBI/HO/MIRSD/SE/CIR/2022/269",
+      "span_faithful": true,
+      "obligation_count": 1
+    },
+    {
+      "case_id": "sebi-2022-09-09-0169#2.1",
+      "regulator": "SEBI",
+      "circular_number": "SEBI/HO/MIRSD/SE/CIR/2022/269",
+      "span_faithful": true,
+      "obligation_count": 1
+    },
+    {
+      "case_id": "sebi-2022-09-09-0169#3.1",
+      "regulator": "SEBI",
+      "circular_number": "SEBI/HO/MIRSD/SE/CIR/2022/269",
+      "span_faithful": true,
+      "obligation_count": 1
+    },
+    {
+      "case_id": "sebi-2022-09-09-0169#4.1",
+      "regulator": "SEBI",
+      "circular_number": "SEBI/HO/MIRSD/SE/CIR/2022/269",
+      "span_faithful": true,
+      "obligation_count": 1
+    },
+    {
+      "case_id": "rbi-2024-01-30-0090#1.1",
+      "regulator": "RBI",
+      "circular_number": "RBI/2023-24/190/DOR.STR.REC.090",
+      "span_faithful": true,
+      "obligation_count": 1
+    },
+    {
+      "case_id": "rbi-2024-01-30-0090#2.1",
+      "regulator": "RBI",
+      "circular_number": "RBI/2023-24/190/DOR.STR.REC.090",
+      "span_faithful": true,
+      "obligation_count": 1
+    },
+    {
+      "case_id": "rbi-2024-01-30-0090#3.1",
+      "regulator": "RBI",
+      "circular_number": "RBI/2023-24/190/DOR.STR.REC.090",
+      "span_faithful": true,
+      "obligation_count": 1
+    },
+    {
+      "case_id": "rbi-2024-01-30-0090#4.1",
+      "regulator": "RBI",
+      "circular_number": "RBI/2023-24/190/DOR.STR.REC.090",
+      "span_faithful": true,
+      "obligation_count": 1
+    },
+    {
+      "case_id": "rbi-2023-03-07-0176#1.1",
+      "regulator": "RBI",
+      "circular_number": "RBI/2022-23/276/DOR.AML.REC.176",
+      "span_faithful": true,
+      "obligation_count": 1
+    },
+    {
+      "case_id": "rbi-2023-03-07-0176#2.1",
+      "regulator": "RBI",
+      "circular_number": "RBI/2022-23/276/DOR.AML.REC.176",
+      "span_faithful": true,
+      "obligation_count": 1
+    },
+    {
+      "case_id": "rbi-2023-03-07-0176#3.1",
+      "regulator": "RBI",
+      "circular_number": "RBI/2022-23/276/DOR.AML.REC.176",
+      "span_faithful": true,
+      "obligation_count": 1
+    },
+    {
+      "case_id": "rbi-2023-03-07-0176#4.1",
+      "regulator": "RBI",
+      "circular_number": "RBI/2022-23/276/DOR.AML.REC.176",
+      "span_faithful": true,
+      "obligation_count": 1
+    },
+    {
+      "case_id": "rbi-2022-04-21-0322#1.1",
+      "regulator": "RBI",
+      "circular_number": "RBI/2022-23/422/DoR.FIN.CIC.322",
+      "span_faithful": true,
+      "obligation_count": 1
+    },
+    {
+      "case_id": "sebi-2023-03-06-0041#1.1",
+      "regulator": "SEBI",
+      "circular_number": "SEBI/HO/AFD/POD/CIR/2023/141",
+      "span_faithful": true,
+      "obligation_count": 1
+    },
+    {
+      "case_id": "sebi-2023-03-06-0041#2.1",
+      "regulator": "SEBI",
+      "circular_number": "SEBI/HO/AFD/POD/CIR/2023/141",
+      "span_faithful": true,
+      "obligation_count": 1
+    },
+    {
+      "case_id": "sebi-2023-03-06-0041#3.1",
+      "regulator": "SEBI",
+      "circular_number": "SEBI/HO/AFD/POD/CIR/2023/141",
+      "span_faithful": true,
+      "obligation_count": 1
+    },
+    {
+      "case_id": "sebi-2023-03-06-0041#4.1",
+      "regulator": "SEBI",
+      "circular_number": "SEBI/HO/AFD/POD/CIR/2023/141",
+      "span_faithful": true,
+      "obligation_count": 1
+    },
+    {
+      "case_id": "rbi-2025-01-06-0020#1.1",
+      "regulator": "RBI",
+      "circular_number": "RBI/2024-25/120/DOR.AML.REC.020",
+      "span_faithful": true,
+      "obligation_count": 1
+    },
+    {
+      "case_id": "rbi-2025-01-06-0020#2.1",
+      "regulator": "RBI",
+      "circular_number": "RBI/2024-25/120/DOR.AML.REC.020",
+      "span_faithful": true,
+      "obligation_count": 1
+    },
+    {
+      "case_id": "rbi-2025-01-06-0020#3.1",
+      "regulator": "RBI",
+      "circular_number": "RBI/2024-25/120/DOR.AML.REC.020",
+      "span_faithful": true,
+      "obligation_count": 1
+    },
+    {
+      "case_id": "rbi-2025-01-06-0020#4.1",
+      "regulator": "RBI",
+      "circular_number": "RBI/2024-25/120/DOR.AML.REC.020",
+      "span_faithful": true,
+      "obligation_count": 1
+    },
+    {
+      "case_id": "rbi-2022-08-26-0300#1.1",
+      "regulator": "RBI",
+      "circular_number": "RBI/2022-23/400/DOR.CRE.REC.300",
+      "span_faithful": true,
+      "obligation_count": 1
+    },
+    {
+      "case_id": "rbi-2022-08-26-0300#2.1",
+      "regulator": "RBI",
+      "circular_number": "RBI/2022-23/400/DOR.CRE.REC.300",
+      "span_faithful": true,
+      "obligation_count": 1
+    },
+    {
+      "case_id": "rbi-2022-08-26-0300#3.1",
+      "regulator": "RBI",
+      "circular_number": "RBI/2022-23/400/DOR.CRE.REC.300",
+      "span_faithful": true,
+      "obligation_count": 1
+    },
+    {
+      "case_id": "rbi-2022-08-26-0300#4.1",
+      "regulator": "RBI",
+      "circular_number": "RBI/2022-23/400/DOR.CRE.REC.300",
+      "span_faithful": true,
+      "obligation_count": 1
+    },
+    {
+      "case_id": "sebi-2024-10-28-0351#1.1",
+      "regulator": "SEBI",
+      "circular_number": "SEBI/HO/IMD/DF2/CIR/2024/451",
+      "span_faithful": true,
+      "obligation_count": 1
+    },
+    {
+      "case_id": "sebi-2024-10-28-0351#2.1",
+      "regulator": "SEBI",
+      "circular_number": "SEBI/HO/IMD/DF2/CIR/2024/451",
+      "span_faithful": true,
+      "obligation_count": 1
+    },
+    {
+      "case_id": "sebi-2024-10-28-0351#3.1",
+      "regulator": "SEBI",
+      "circular_number": "SEBI/HO/IMD/DF2/CIR/2024/451",
+      "span_faithful": true,
+      "obligation_count": 1
+    },
+    {
+      "case_id": "sebi-2024-10-28-0351#4.1",
+      "regulator": "SEBI",
+      "circular_number": "SEBI/HO/IMD/DF2/CIR/2024/451",
+      "span_faithful": true,
+      "obligation_count": 1
+    },
+    {
+      "case_id": "rbi-2024-07-28-0350#1.1",
+      "regulator": "RBI",
+      "circular_number": "RBI/2024-25/450/DOR.FIN.REC.350",
+      "span_faithful": true,
+      "obligation_count": 1
+    },
+    {
+      "case_id": "rbi-2024-07-28-0350#2.1",
+      "regulator": "RBI",
+      "circular_number": "RBI/2024-25/450/DOR.FIN.REC.350",
+      "span_faithful": true,
+      "obligation_count": 1
+    },
+    {
+      "case_id": "rbi-2024-07-28-0350#3.1",
+      "regulator": "RBI",
+      "circular_number": "RBI/2024-25/450/DOR.FIN.REC.350",
+      "span_faithful": true,
+      "obligation_count": 1
+    },
+    {
+      "case_id": "rbi-2024-07-28-0350#4.1",
+      "regulator": "RBI",
+      "circular_number": "RBI/2024-25/450/DOR.FIN.REC.350",
+      "span_faithful": true,
+      "obligation_count": 1
+    },
+    {
+      "case_id": "rbi-2022-12-20-0354#1.1",
+      "regulator": "RBI",
+      "circular_number": "RBI/2022-23/454/DOR.STR.REC.354",
+      "span_faithful": true,
+      "obligation_count": 1
+    },
+    {
+      "case_id": "rbi-2022-12-20-0354#2.1",
+      "regulator": "RBI",
+      "circular_number": "RBI/2022-23/454/DOR.STR.REC.354",
+      "span_faithful": true,
+      "obligation_count": 1
+    },
+    {
+      "case_id": "rbi-2022-12-20-0354#3.1",
+      "regulator": "RBI",
+      "circular_number": "RBI/2022-23/454/DOR.STR.REC.354",
+      "span_faithful": true,
+      "obligation_count": 1
+    },
+    {
+      "case_id": "rbi-2022-12-20-0354#4.1",
+      "regulator": "RBI",
+      "circular_number": "RBI/2022-23/454/DOR.STR.REC.354",
+      "span_faithful": true,
+      "obligation_count": 1
+    },
+    {
+      "case_id": "sebi-2023-09-22-0153#1.1",
+      "regulator": "SEBI",
+      "circular_number": "SEBI/HO/MRD/DSA/CIR/2023/253",
+      "span_faithful": true,
+      "obligation_count": 1
+    }
+  ]
+}

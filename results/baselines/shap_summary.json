@@ -1,0 +1,170 @@
+{
+  "regulator": [
+    {
+      "feature": "tfidf:by rbi",
+      "mean_abs_shap": 5.487681
+    },
+    {
+      "feature": "tfidf:by sebi",
+      "mean_abs_shap": 0.607046
+    },
+    {
+      "feature": "tfidf:no rbi",
+      "mean_abs_shap": 0.122642
+    },
+    {
+      "feature": "feat_has_anaphora",
+      "mean_abs_shap": 0.0
+    },
+    {
+      "feature": "feat_has_ref_dl",
+      "mean_abs_shap": 0.0
+    },
+    {
+      "feature": "feat_has_periodic",
+      "mean_abs_shap": 0.0
+    },
+    {
+      "feature": "feat_has_on_or_before",
+      "mean_abs_shap": 0.0
+    },
+    {
+      "feature": "feat_has_within",
+      "mean_abs_shap": 0.0
+    },
+    {
+      "feature": "feat_has_shall_not",
+      "mean_abs_shap": 0.0
+    },
+    {
+      "feature": "feat_has_sebi",
+      "mean_abs_shap": 0.0
+    }
+  ],
+  "obligation_type": [
+    {
+      "feature": "tfidf:not",
+      "mean_abs_shap": 4.71947
+    },
+    {
+      "feature": "tfidf:shall not",
+      "mean_abs_shap": 1.055557
+    },
+    {
+      "feature": "tfidf:valuation",
+      "mean_abs_shap": 0.151937
+    },
+    {
+      "feature": "tfidf:credit",
+      "mean_abs_shap": 0.024368
+    },
+    {
+      "feature": "feat_has_anaphora",
+      "mean_abs_shap": 0.0
+    },
+    {
+      "feature": "feat_has_ref_dl",
+      "mean_abs_shap": 0.0
+    },
+    {
+      "feature": "feat_has_periodic",
+      "mean_abs_shap": 0.0
+    },
+    {
+      "feature": "feat_has_on_or_before",
+      "mean_abs_shap": 0.0
+    },
+    {
+      "feature": "feat_has_within",
+      "mean_abs_shap": 0.0
+    },
+    {
+      "feature": "feat_has_shall_not",
+      "mean_abs_shap": 0.0
+    }
+  ],
+  "actor_class": [
+    {
+      "feature": "tfidf:accept",
+      "mean_abs_shap": 0.217548
+    },
+    {
+      "feature": "tfidf:alerts",
+      "mean_abs_shap": 0.213988
+    },
+    {
+      "feature": "tfidf:business",
+      "mean_abs_shap": 0.213711
+    },
+    {
+      "feature": "tfidf:and payments",
+      "mean_abs_shap": 0.208058
+    },
+    {
+      "feature": "tfidf:100",
+      "mean_abs_shap": 0.207321
+    },
+    {
+      "feature": "tfidf:and related",
+      "mean_abs_shap": 0.20716
+    },
+    {
+      "feature": "tfidf:any",
+      "mean_abs_shap": 0.199991
+    },
+    {
+      "feature": "tfidf:clause credit",
+      "mean_abs_shap": 0.189088
+    },
+    {
+      "feature": "tfidf:all",
+      "mean_abs_shap": 0.187787
+    },
+    {
+      "feature": "tfidf:and",
+      "mean_abs_shap": 0.173489
+    }
+  ],
+  "deadline_kind": [
+    {
+      "feature": "tfidf:within",
+      "mean_abs_shap": 0.640748
+    },
+    {
+      "feature": "tfidf:on or",
+      "mean_abs_shap": 0.567366
+    },
+    {
+      "feature": "feat_has_periodic",
+      "mean_abs_shap": 0.533754
+    },
+    {
+      "feature": "tfidf:as specified",
+      "mean_abs_shap": 0.419015
+    },
+    {
+      "feature": "tfidf:valuation",
+      "mean_abs_shap": 0.410697
+    },
+    {
+      "feature": "tfidf:or before",
+      "mean_abs_shap": 0.136526
+    },
+    {
+      "feature": "feat_has_within",
+      "mean_abs_shap": 0.108816
+    },
+    {
+      "feature": "tfidf:on",
+      "mean_abs_shap": 0.099128
+    },
+    {
+      "feature": "tfidf:shall not",
+      "mean_abs_shap": 0.084599
+    },
+    {
+      "feature": "tfidf:not",
+      "mean_abs_shap": 0.083343
+    }
+  ]
+}
