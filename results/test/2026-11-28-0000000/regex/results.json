@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "suite": "bakeoff-extraction",
+  "split": "test",
+  "dataset_version": "bakeoff-2026-11-28",
+  "dataset_sha256": "ad9319dbee5da46400fa5377545f7c19aa2dc3451bda8d675007dd62676a0596",
+  "n": 523,
+  "seeds": [
+    0
+  ],
+  "arm": "regex",
+  "model_aliases": [
+    "regex"
+  ],
+  "resolved_model_ids": [
+    "deterministic-regex-v1"
+  ],
+  "price_table_date": "2026-11-28",
+  "commit_sha": "0000000",
+  "hardware": "CPU / Hosted API",
+  "timestamp": "2026-11-28T16:03:46.784301+00:00",
+  "metrics": {
+    "circular_field_f1": {
+      "value": 0.883047
+    },
+    "circular_exact_accuracy": {
+      "value": 0.313576,
+      "ci_low": 0.275335,
+      "ci_high": 0.355641,
+      "ci_method": "BCa",
+      "resamples": 10000
+    },
+    "obligation_record_f1": {
+      "value": 0.707457,
+      "ci_low": 0.667304,
+      "ci_high": 0.745698,
+      "ci_method": "BCa",
+      "resamples": 10000
+    },
+    "detection_f1": {
+      "value": 1.0
+    },
+    "cross_refs_f1": {
+      "value": 1.0
+    },
+    "span_faithfulness": {
+      "value": 1.0
+    },
+    "schema_validity": {
+      "value": 1.0
+    },
+    "cost_per_correct_inr": {
+      "value": 0.000707
+    },
+    "p50_latency_ms": {
+      "value": 0.118
+    },
+    "p95_latency_ms": {
+      "value": 0.195
+    }
+  }
+}

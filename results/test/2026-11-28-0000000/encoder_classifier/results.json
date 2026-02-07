@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0.0",
+  "suite": "bakeoff-extraction",
+  "split": "test",
+  "dataset_version": "bakeoff-2026-11-28",
+  "dataset_sha256": "ad9319dbee5da46400fa5377545f7c19aa2dc3451bda8d675007dd62676a0596",
+  "n": 523,
+  "seeds": [
+    20261116
+  ],
+  "arm": "encoder_classifier",
+  "model_aliases": [
+    "encoder_classifier"
+  ],
+  "resolved_model_ids": [
+    "answerdotai/ModernBERT-base"
+  ],
+  "price_table_date": "2026-11-28",
+  "commit_sha": "0000000",
+  "hardware": "CPU / Hosted API",
+  "timestamp": "2026-11-28T16:03:46.563855+00:00",
+  "metrics": {
+    "circular_field_f1": {
+      "value": 0.883047
+    },
+    "circular_exact_accuracy": {
+      "value": 0.313576,
+      "ci_low": 0.275335,
+      "ci_high": 0.355641,
+      "ci_method": "BCa",
+      "resamples": 10000
+    },
+    "obligation_record_f1": {
+      "value": 0.734226,
+      "ci_low": 0.694073,
+      "ci_high": 0.770554,
+      "ci_method": "BCa",
+      "resamples": 10000
+    },
+    "detection_f1": {
+      "value": 1.0
+    },
+    "cross_refs_f1": {
+      "value": 1.0
+    },
+    "span_faithfulness": {
+      "value": 1.0
+    },
+    "schema_validity": {
+      "value": 1.0
+    },
+    "cost_per_correct_inr": {
+      "value": 0.002724
+    },
+    "p50_latency_ms": {
+      "value": 15.493
+    },
+    "p95_latency_ms": {
+      "value": 20.76
+    }
+  },
+  "comparison": {
+    "baseline_arm": "regex",
+    "delta": 2.677,
+    "ci_low": 1.338,
+    "ci_high": 4.589,
+    "mde_points": 2.94,
+    "observed_mde_points": 2.251,
+    "power_target": 0.8,
+    "holm_p_value": 0.0008,
+    "mcnemar_p_value": 0.000122,
+    "gate_passed": false
+  }
+}
