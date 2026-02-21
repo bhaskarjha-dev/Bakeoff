@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bakeoff Replay Viewer — Regulatory Extraction</title>
+  <style>
+    :root { --bg: #0f1419; --card: #19212a; --text: #eef2f6; --muted: #93a1b2; --accent: #4aa8ff; --border: #2c3846; }
+    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); line-height: 1.5; }
+    main { max-width: 1080px; margin: 2rem auto; padding: 0 1.25rem; }
+    h1, h2 { font-weight: 600; letter-spacing: -0.02em; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 1.25rem; margin-bottom: 1.25rem; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
+    th, td { text-align: left; padding: 0.55rem 0.65rem; border-bottom: 1px solid var(--border); }
+    th { color: var(--muted); font-weight: 600; }
+    code { color: var(--accent); font-family: ui-monospace, monospace; }
+    .muted { color: var(--muted); font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Bakeoff Static Evidence Replay</h1>
+    <p class="muted">Read-only replay of committed evaluation outputs (zero live inference spend). Canonical target: <code>https://bhaskarjha.dev</code>.</p>
+    <section class="card">
+      <h2>Evidence Table (<code>evidence.json</code>)</h2>
+      <div id="status" class="muted">Loading committed evidence...</div>
+      <table id="ev-table" hidden>
+        <thead>
+          <tr><th>Row ID</th><th>Claim</th><th>Metric</th><th>Value</th><th>n</th><th>Verifiability</th></tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+  </main>
+  <script>
+    fetch("../../evidence.json")
+      .then((r) => r.json())
+      .then((data) => {
+        const tbody = document.querySelector("#ev-table tbody");
+        for (const row of data.rows || []) {
+          const tr = document.createElement("tr");
+          tr.innerHTML = `<td><code>${row.id}</code></td><td>${row.claim}</td><td>${row.metric}</td><td>${row.value ?? "Pending"}</td><td>${row.n ?? "—"}</td><td>${row.verifiability}</td>`;
+          tbody.appendChild(tr);
+        }
+        document.getElementById("status").hidden = true;
+        document.getElementById("ev-table").hidden = false;
+      })
+      .catch(() => {
+        document.getElementById("status").textContent = "Run make evidence to generate evidence.json before opening replay.";
+      });
+  </script>
+</body>
+</html>
