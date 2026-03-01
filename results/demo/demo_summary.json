@@ -1,0 +1,86 @@
+{
+  "regex": {
+    "circular_field_f1": 0.8333333333333334,
+    "circular_exact_accuracy": 0.0,
+    "obligation_record_f1": 0.75,
+    "detection_f1": 1.0,
+    "cross_refs_f1": 1.0,
+    "span_faithfulness": 1.0,
+    "schema_validity": 1.0,
+    "cost_per_correct_inr": 0.0006666666666666666,
+    "p50_latency_ms": 0.1157,
+    "p95_latency_ms": 0.5824049999999994
+  },
+  "xgboost_shap": {
+    "circular_field_f1": 0.8333333333333334,
+    "circular_exact_accuracy": 0.0,
+    "obligation_record_f1": 0.16666666666666666,
+    "detection_f1": 1.0,
+    "cross_refs_f1": 1.0,
+    "span_faithfulness": 1.0,
+    "schema_validity": 1.0,
+    "cost_per_correct_inr": 0.006,
+    "p50_latency_ms": 0.41095000000000004,
+    "p95_latency_ms": 0.44754499999999997
+  },
+  "encoder_classifier": {
+    "circular_field_f1": 0.8333333333333334,
+    "circular_exact_accuracy": 0.0,
+    "obligation_record_f1": 0.75,
+    "detection_f1": 1.0,
+    "cross_refs_f1": 1.0,
+    "span_faithfulness": 1.0,
+    "schema_validity": 1.0,
+    "cost_per_correct_inr": 0.0026666666666666666,
+    "p50_latency_ms": 0.89405,
+    "p95_latency_ms": 0.9907499999999999
+  },
+  "frontier_0shot": {
+    "circular_field_f1": 1.0,
+    "circular_exact_accuracy": 1.0,
+    "obligation_record_f1": 0.3333333333333333,
+    "detection_f1": 1.0,
+    "cross_refs_f1": 0.0,
+    "span_faithfulness": 1.0,
+    "schema_validity": 1.0,
+    "cost_per_correct_inr": 0.11245200000000001,
+    "p50_latency_ms": 0.0205,
+    "p95_latency_ms": 0.02345
+  },
+  "open_prompt_0shot": {
+    "circular_field_f1": 1.0,
+    "circular_exact_accuracy": 1.0,
+    "obligation_record_f1": 0.3333333333333333,
+    "detection_f1": 1.0,
+    "cross_refs_f1": 0.0,
+    "span_faithfulness": 1.0,
+    "schema_validity": 1.0,
+    "cost_per_correct_inr": 0.11245200000000001,
+    "p50_latency_ms": 1.0,
+    "p95_latency_ms": 1.0
+  },
+  "long_context_cache": {
+    "circular_field_f1": 1.0,
+    "circular_exact_accuracy": 1.0,
+    "obligation_record_f1": 0.3333333333333333,
+    "detection_f1": 1.0,
+    "cross_refs_f1": 0.0,
+    "span_faithfulness": 1.0,
+    "schema_validity": 1.0,
+    "cost_per_correct_inr": 0.11245200000000001,
+    "p50_latency_ms": 0.0265,
+    "p95_latency_ms": 0.03604999999999999
+  },
+  "retrieval_rag": {
+    "circular_field_f1": 1.0,
+    "circular_exact_accuracy": 1.0,
+    "obligation_record_f1": 0.4166666666666667,
+    "detection_f1": 1.0,
+    "cross_refs_f1": 0.5,
+    "span_faithfulness": 1.0,
+    "schema_validity": 1.0,
+    "cost_per_correct_inr": 0.0899616,
+    "p50_latency_ms": 0.0275,
+    "p95_latency_ms": 0.0339
+  }
+}
