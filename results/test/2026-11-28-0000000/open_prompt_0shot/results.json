@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0.0",
+  "suite": "bakeoff-extraction",
+  "split": "test",
+  "dataset_version": "bakeoff-2026-11-28",
+  "dataset_sha256": "ad9319dbee5da46400fa5377545f7c19aa2dc3451bda8d675007dd62676a0596",
+  "n": 523,
+  "seeds": [
+    0
+  ],
+  "arm": "open_prompt_0shot",
+  "model_aliases": [
+    "open_prompt_0shot"
+  ],
+  "resolved_model_ids": [
+    "Qwen/Qwen3-0.6B@bf16_lora"
+  ],
+  "price_table_date": "2026-11-28",
+  "commit_sha": "0000000",
+  "hardware": "NVIDIA RTX 3500 Ada 12GB",
+  "timestamp": "2026-11-28T16:03:46.675261+00:00",
+  "metrics": {
+    "circular_field_f1": {
+      "value": 0.762269
+    },
+    "circular_exact_accuracy": {
+      "value": 0.043977,
+      "ci_low": 0.028681,
+      "ci_high": 0.06501,
+      "ci_method": "BCa",
+      "resamples": 10000
+    },
+    "obligation_record_f1": {
+      "value": 0.087954,
+      "ci_low": 0.06501,
+      "ci_high": 0.114723,
+      "ci_method": "BCa",
+      "resamples": 10000
+    },
+    "detection_f1": {
+      "value": 0.359465
+    },
+    "cross_refs_f1": {
+      "value": 0.257496
+    },
+    "span_faithfulness": {
+      "value": 0.751434
+    },
+    "schema_validity": {
+      "value": 1.0
+    },
+    "cost_per_correct_inr": {
+      "value": 0.077867
+    },
+    "p50_latency_ms": {
+      "value": 1342.567
+    },
+    "p95_latency_ms": {
+      "value": 9881.876
+    }
+  },
+  "comparison": {
+    "baseline_arm": "regex",
+    "delta": -61.95,
+    "ci_low": -66.157,
+    "ci_high": -57.553,
+    "mde_points": 2.94,
+    "observed_mde_points": 6.19,
+    "power_target": 0.8,
+    "holm_p_value": 0.00030000000000000003,
+    "mcnemar_p_value": 0.0,
+    "gate_passed": true
+  }
+}
