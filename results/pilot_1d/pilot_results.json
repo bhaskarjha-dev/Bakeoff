@@ -1,0 +1,46 @@
+{
+  "timestamp": "2026-11-28T13:33:07.390723+00:00",
+  "gpu": "NVIDIA RTX 3500 Ada Generation Laptop GPU",
+  "vram_ceiling_gb": 11.2,
+  "candidates": [
+    {
+      "alias": "qwen3-0.6b",
+      "model_id": "Qwen/Qwen3-0.6B",
+      "params_b": 0.6,
+      "precision_mode": "bf16_lora",
+      "peak_train_vram_gb": 3.0647,
+      "fits_12gb_budget": true,
+      "dev_circular_f1": 0.8333,
+      "dev_obligation_f1": 0.05,
+      "schema_validity": 1.0,
+      "p50_latency_ms": 7639.83,
+      "error": null
+    },
+    {
+      "alias": "granite-4.2-3b",
+      "model_id": "ibm-granite/granite-4.2-3b",
+      "params_b": 3.0,
+      "precision_mode": "bf16_lora",
+      "peak_train_vram_gb": 8.2389,
+      "fits_12gb_budget": true,
+      "dev_circular_f1": 0.925,
+      "dev_obligation_f1": 0.15,
+      "schema_validity": 1.0,
+      "p50_latency_ms": 2452.35,
+      "error": null
+    },
+    {
+      "alias": "qwen3-4b",
+      "model_id": "Qwen/Qwen3-4B",
+      "params_b": 4.0,
+      "precision_mode": "nf4_qlora",
+      "peak_train_vram_gb": 6.2294,
+      "fits_12gb_budget": true,
+      "dev_circular_f1": 1.0,
+      "dev_obligation_f1": 0.05,
+      "schema_validity": 1.0,
+      "p50_latency_ms": 11986.55,
+      "error": null
+    }
+  ]
+}

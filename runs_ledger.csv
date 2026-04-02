@@ -1,0 +1,8 @@
+﻿started_at,finished_at,kind,arm_name,model_id,precision_mode,seed,data_size_label,lora_r,learning_rate,steps,final_loss,peak_vram_gb,gpu_hours,gpu_model
+2026-11-28T11:43:15.357841+00:00,2026-11-28T11:43:15.357841+00:00,baseline,regex,deterministic-regex-v1,none,0,none,0,0.0,0,0.0,0.0,0.0,CPU
+2026-11-28T11:43:18.669203+00:00,2026-11-28T11:43:18.669203+00:00,baseline,xgboost_shap,xgboost-3.4-shap,none,0,none,0,0.0,0,0.0,0.0,0.0,CPU
+2026-11-28T11:44:51.858310+00:00,2026-11-28T11:44:51.858310+00:00,baseline,encoder_classifier,answerdotai/ModernBERT-base,none,0,none,0,0.0,0,0.0,0.0,0.0,CPU
+2026-11-28T12:33:25.668602+00:00,2026-11-28T12:33:25.668602+00:00,baseline,open_prompt_0shot,Qwen/Qwen3-0.6B,none,0,none,0,0.0,0,0.0,0.0,0.0,CPU
+2026-11-28T13:22:13.570971+00:00,2026-11-28T13:22:25.575039+00:00,finetune,pilot_qwen3-0.6b,Qwen/Qwen3-0.6B,bf16_lora,20261116,pilot32,8,0.0002,8,0.610966,3.0647,0.001598,NVIDIA RTX 3500 Ada Generation Laptop GPU
+2026-11-28T13:25:04.732723+00:00,2026-11-28T13:27:19.995904+00:00,finetune,pilot_granite-4.2-3b,ibm-granite/granite-4.2-3b,bf16_lora,20261116,pilot32,8,0.0002,8,0.252127,8.2389,0.032161,NVIDIA RTX 3500 Ada Generation Laptop GPU
+2026-11-28T13:28:17.249579+00:00,2026-11-28T13:28:41.611681+00:00,finetune,pilot_qwen3-4b,Qwen/Qwen3-4B,nf4_qlora,20261116,pilot32,8,0.0002,8,0.62791,6.2294,0.003506,NVIDIA RTX 3500 Ada Generation Laptop GPU
