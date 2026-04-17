@@ -38,6 +38,7 @@ def run_repo_hygiene_checks(root: Path) -> list[str]:
     gitignore = (
         (root / ".gitignore").read_text(encoding="utf-8") if (root / ".gitignore").exists() else ""
     )
+    has_private_docs = (root / ".spec").exists() or (root / "CONTRACT.md").exists()
     exclude = (
         (root / ".git" / "info" / "exclude").read_text(encoding="utf-8")
         if (root / ".git" / "info" / "exclude").exists()
@@ -46,7 +47,7 @@ def run_repo_hygiene_checks(root: Path) -> list[str]:
     for token in (".spec/", "CONTRACT.md"):
         if token not in gitignore:
             errors.append(f".gitignore missing exclusion '{token}'")
-        if token not in exclude:
+        if has_private_docs and token not in exclude:
             errors.append(f".git/info/exclude missing exclusion '{token}'")
 
     # Check tracked and non-ignored untracked files.

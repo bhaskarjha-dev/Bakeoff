@@ -52,3 +52,17 @@ def test_c6_span_validates_against_telemetry_schema() -> None:
 def test_repo_hygiene_passes() -> None:
     errs = run_repo_hygiene_checks(Path.cwd())
     assert errs == [], f"Hygiene failures: {errs}"
+
+
+@pytest.mark.contract
+def test_repo_hygiene_allows_clean_ci_clone_without_private_docs(tmp_path: Path) -> None:
+    import subprocess
+
+    subprocess.run(["git", "init", "-q"], cwd=tmp_path, check=True)
+    (tmp_path / ".gitignore").write_text(".spec/\nCONTRACT.md\n", encoding="utf-8")
+    errs = run_repo_hygiene_checks(tmp_path)
+    assert errs == []
+
+    (tmp_path / ".spec").mkdir()
+    errs_with_spec = run_repo_hygiene_checks(tmp_path)
+    assert any(".git/info/exclude" in e for e in errs_with_spec)
